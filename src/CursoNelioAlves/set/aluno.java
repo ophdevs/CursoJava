@@ -3,19 +3,19 @@ package CursoNelioAlves.set;
 import java.util.Objects;
 
 public class aluno {
-   private String id;
+   private Integer id;
    private String curso;
 
-    public aluno(String id, String curso) {
+    public aluno(Integer id, String curso) {
         this.id = id;
         this.curso = curso;
     }
 
-    public String getId() {
+    public Integer getId() {
         return id;
     }
 
-    public void setId(String id) {
+    public void setId(Integer id) {
         this.id = id;
     }
 

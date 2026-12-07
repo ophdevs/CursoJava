@@ -8,36 +8,18 @@ public class exercicio {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        Set<Integer> alunos = new HashSet<>();
+        Set<aluno> alunos = new HashSet<>();
+        String[] cursos = {"A", "B", "C"};
 
-        System.out.println("Alunos curso A? ");
-        int qnt = sc.nextInt();
-        sc.nextLine();
-
-        for (int i = 0; i < qnt; i++){
-            int aluno = sc.nextInt();
+        for (String p : cursos){ //vai rodar dentro do array de curso e passar pro outro curso
+            System.out.println("Quantos alunos no curso " + p);
+            int qtd = sc.nextInt();
             sc.nextLine();
-            alunos.add(aluno);
-        }
-
-        System.out.println("Alunos curso B? ");
-        int qnt2 = sc.nextInt();
-        sc.nextLine();
-
-        for (int i = 0; i < qnt2; i++){
-            int aluno = sc.nextInt();
-            sc.nextLine();
-            alunos.add(aluno);
-        }
-
-        System.out.println("Alunos curso c? ");
-        int qnt3 = sc.nextInt();
-        sc.nextLine();
-
-        for (int i = 0; i < qnt3; i++){
-            int aluno = sc.nextInt();
-            sc.nextLine();
-            alunos.add(aluno);
+            for (int i = 0; i < qtd; i++) {
+                int id= sc.nextInt();
+                sc.nextLine();
+                alunos.add(new aluno(id, p));
+            }
         }
 
         System.out.println("a quantidade de alunos é: " + alunos.size());
