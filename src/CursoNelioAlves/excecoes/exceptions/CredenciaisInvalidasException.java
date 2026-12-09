@@ -1,4 +1,4 @@
-package CursoNelioAlves.model.exceptions;
+package CursoNelioAlves.excecoes.exceptions;
 
 public class CredenciaisInvalidasException extends RuntimeException {
     public CredenciaisInvalidasException(String message) {

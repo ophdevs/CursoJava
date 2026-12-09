@@ -1,7 +1,7 @@
 package CursoNelioAlves.excecoes;
 
-import CursoNelioAlves.model.exceptions.LoginVazioException;
-import CursoNelioAlves.model.exceptions.Usuario;
+import CursoNelioAlves.excecoes.exceptions.LoginVazioException;
+import CursoNelioAlves.excecoes.exceptions.Usuario;
 
 public class Login {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package CursoNelioAlves.model.exceptions;
+package CursoNelioAlves.excecoes.exceptions;
 
 public class Usuario {
     private String login;

@@ -1,4 +1,4 @@
-package CursoNelioAlves.model.exceptions;
+package CursoNelioAlves.excecoes.exceptions;
 
 public class LoginVazioException extends Exception{
     public LoginVazioException(String mensagem) { super(mensagem);  }
